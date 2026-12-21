@@ -1,24 +1,19 @@
-{
- "cells": [],
- "metadata": {
-  "kernelspec": {
-   "display_name": "Python 3",
-   "language": "python",
-   "name": "python3"
-  },
-  "language_info": {
-   "codemirror_mode": {
-    "name": "ipython",
-    "version": 3
-   },
-   "file_extension": ".py",
-   "mimetype": "text/x-python",
-   "name": "python",
-   "nbconvert_exporter": "python",
-   "pygments_lexer": "ipython3",
-   "version": "3.14.10"
-  }
- },
- "nbformat": 4,
- "nbformat_minor": 5
-}
+# import library
+import tkinter as tk
+
+# Create the main application
+root=tk.Tk()
+root.title("Simple Tkinter App")
+root.geometry("200x100")
+
+# Function to display_Hello
+def greet():
+    print("Hello,Kya Haal Hai!")
+    print("Bye")
+    
+# Create a button that triggers the greet functioon
+greet_button=tk.Button(root,text="Greet",command=greet)
+greet_button.pack(pady=10)
+
+# Start the tkinter event loo
+root.mainloop()
