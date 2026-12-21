@@ -1,20 +1,24 @@
-# import tkinter
-import tkinter as tk
-
-# Create the main application window
-root=tk.Tk()
-root.title("Simple Tkinter App")
-root.geometry("200x100") # Set Window size
-
-# Function to print "Hello, World!" in the console
-def greet():
-    print("Hello,Namaste")
-    print("good bye")
-    print("Welcome to Tkinter")
-
-# Create a button that triggers the greet() function
-greet_button=tk.Button(root,text="Click here",command=greet) 
-greet_button.pack(pady=20) # Pack the button into the window
-
-# Start the Tkinter event loop
-root.mainloop()   
+{
+ "cells": [],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.10"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
